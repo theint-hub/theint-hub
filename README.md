@@ -7,7 +7,7 @@ Self-taught front-end developer learning HTML, CSS, JavaScript and React. I like
 - **Languages:** HTML5, CSS3, JavaScript (ES6)
 - **Frameworks and libraries:** React (Vite), Tailwind CSS, Bootstrap
 - **Tools:** Git, GitHub, Netlify, VS Code
-- **Other:** Responsive design, working with APIs (fetch, GraphQL), localStorage
+- **Other:** Responsive design, working with APIs (fetch), localStorage
 
 ## 🚀 Projects
 
@@ -30,8 +30,8 @@ A watchlist and reading list for movies and books, with status tabs, search, fil
 ## 📫 Contact
 
 - GitHub: [@theint-hub](https://github.com/theint-hub)
-- Email: theint0206@gmail.com
 
 ---
 
-Currently learning: React
+- Currently learning: React
+- Planning to learn: backend basics
