@@ -33,5 +33,5 @@ A watchlist and reading list for movies and books, with status tabs, search, fil
 
 ---
 
-- Currently learning: React
+- Currently learning: SQL
 - Planning to learn: backend basics
